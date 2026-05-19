@@ -1,0 +1,71 @@
+/* Retro Pastel / Neo-Brutalism Core */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+body {
+    font-family: 'Space Mono', monospace;
+    background-color: #FFF9E6; /* Cream Pastel Background */
+    background-image: radial-gradient(#111827 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.retro-panel {
+    background: #FFFFFF;
+    border: 2px solid #111827;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0px 0px #111827;
+    transition: all 0.2s ease;
+}
+
+/* Hard shadow button click effect */
+.retro-btn {
+    border: 2px solid #111827;
+    box-shadow: 4px 4px 0px 0px #111827;
+    transition: all 0.1s ease;
+    cursor: pointer;
+}
+
+.retro-btn:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px 0px #111827;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #FFF9E6;
+    border-left: 2px solid #111827;
+}
+::-webkit-scrollbar-thumb {
+    background: #FFB3BA; /* Pastel Pink */
+    border: 2px solid #111827;
+    border-radius: 4px;
+}
+
+/* Scenario Button Active State */
+.scenario-btn {
+    background: #FFFFFF;
+}
+.scenario-btn.active {
+    background: #BAFFC9 !important; /* Pastel Green */
+    box-shadow: inset 4px 4px 0px 0px rgba(0,0,0,0.05);
+}
+
+/* Status Indicators */
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border: 2px solid #111827;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.anim-bounce {
+    animation: bounce-sm 0.5s infinite alternate;
+}
+@keyframes bounce-sm {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-4px); }
+}
